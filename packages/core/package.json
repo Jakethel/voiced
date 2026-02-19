@@ -1,0 +1,21 @@
+{
+  "name": "@voiced/core",
+  "version": "1.0.0",
+  "description": "Core logic for Voiced - refinement, dictionary, snippets, metrics",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.2.2"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.8",
+    "@vitest/coverage-v8": "^1.0.0",
+    "vitest": "^1.0.4"
+  }
+}

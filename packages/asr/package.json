@@ -1,0 +1,19 @@
+{
+  "name": "@voiced/asr",
+  "version": "1.0.0",
+  "description": "ASR (Automatic Speech Recognition) adapters for Voiced",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "form-data": "^4.0.0",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "vitest": "^1.0.4"
+  }
+}
